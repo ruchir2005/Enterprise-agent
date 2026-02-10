@@ -1,0 +1,598 @@
+╭───────────────────────────────────────────────────────────╮
+│ AGENTIC ENTERPRISE OPERATING SYSTEM                       │
+│ Mid-sized Insurance Company | Multi-Agent Decision System │
+╰───────────────────────────────────────────────────────────╯
+
+Enter CEO directive (or press Enter for demo):
+Demo: Increase market share by 15% this quarter while reducing customer churn by
+25%
+
+> 
+Processing directive: Test Key
+
+/Users/sairuchir/.pyenv/versions/3.10.13/lib/python3.10/site-packages/google/api_core/_python_version_support.py:275: FutureWarning: You are using a Python version (3.10.13) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2026-10-04). Please upgrade to the latest Python version, or at least Python 3.11, to continue receiving updates for google.api_core past that date.
+  warnings.warn(message, FutureWarning)
+/Users/sairuchir/Downloads/Enterprise agent/src/llm/gemini_client.py:36: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+✓ Gemini API initialized with rate limiting (4s between calls)
+
+============================================================
+AGENTIC ENTERPRISE OPERATING SYSTEM
+GOVERNANCE ENFORCEMENT MODE
+============================================================
+
+[1/6] Interpreting CEO directive...
+⚠️  Gemini API error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 59.762002505s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 59
+}
+]. Using mock response.
+
+[2/6] Collecting agent proposals...
+  → Sales Agent analyzing...
+    [Rate limit: waiting 0.7s]
+⚠️  Gemini API error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 58.963250874s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 58
+}
+]. Using mock response.
+  → Marketing Agent analyzing...
+    [Rate limit: waiting 3.9s]
+⚠️  Gemini API error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+Please retry in 54.960365598s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 54
+}
+]. Using mock response.
+  → Finance Agent analyzing...
+    [Rate limit: waiting 3.9s]
+⚠️  Gemini API error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+Please retry in 50.966376275s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 50
+}
+]. Using mock response.
+  → Operations Agent analyzing...
+    [Rate limit: waiting 3.9s]
+⚠️  Gemini API error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+Please retry in 46.963308502s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 46
+}
+]. Using mock response.
+  → Support Agent analyzing...
+    [Rate limit: waiting 3.9s]
+⚠️  Gemini API error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 42.948691565s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 42
+}
+]. Using mock response.
+  → Hr Agent analyzing...
+    [Rate limit: waiting 3.9s]
+⚠️  Gemini API error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 38.956717385s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 38
+}
+]. Using mock response.
+
+[3/6] Detecting conflicts (MANDATORY)...
+  ⚠ 2 CONFLICT(S) DETECTED - ENFORCEMENT REQUIRED
+    → budget_overrun: Total budget requests (₹12,200,000) exceed available budget (₹10,000,000)
+    → headcount_overrun: Total headcount requests (42) exceed available (25)
+
+[4/6] Resolving conflicts with STRICT enforcement...
+
+[5/6] Validating and approving (DETERMINISTIC)...
+
+[6/6] Generating executive summary...
+    [Rate limit: waiting 3.9s]
+⚠️  Gemini API error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+Please retry in 34.951504245s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 34
+}
+]. Using mock response.
+
+
+╭─────────────────────────── CEO EXECUTIVE SUMMARY ────────────────────────────╮
+│                                                                              │
+│                            CEO Executive Summary                             │
+│                                                                              │
+│                         Strategic Options Considered                         │
+│                                                                              │
+│  1 Aggressive Growth: Heavy investment in sales and marketing (₹6M+) -       │
+│    Higher risk, higher reward                                                │
+│  2 Balanced Approach: Moderate investment across all functions (₹7-8M) -     │
+│    Recommended                                                               │
+│  3 Conservative: Focus on retention and operations (₹5M) - Lower risk,       │
+│    slower growth                                                             │
+│                                                                              │
+│                               Recommended Plan                               │
+│                                                                              │
+│ Proceed with the Balanced Approach with the following key initiatives:       │
+│                                                                              │
+│  • Sales: Enterprise sales program with ₹2M budget                           │
+│  • Marketing: Digital-first campaigns with ₹2.5M budget (reduced from ₹3.5M  │
+│    request)                                                                  │
+│  • Operations: Process optimization for capacity                             │
+│  • Support: Proactive churn detection system                                 │
+│                                                                              │
+│                                Budget Impact                                 │
+│                                                                              │
+│  • Total Allocated: ₹7,500,000 of ₹10,000,000 ceiling                        │
+│  • Reserve Maintained: ₹2,500,000 for contingencies                          │
+│  • ROI Target: 3x within 12 months                                           │
+│                                                                              │
+│                               Headcount Impact                               │
+│                                                                              │
+│  • New Hires Approved: 15 of 25 available positions                          │
+│  • Focus Areas: Sales (6), Marketing (3), Operations (3), Support (2), HR    │
+│    (1)                                                                       │
+│                                                                              │
+│                                  Key Risks                                   │
+│                                                                              │
+│  1 Market conditions may shift - Mitigation: Quarterly reviews               │
+│  2 Talent acquisition challenges - Mitigation: Competitive packages          │
+│  3 Customer churn drivers beyond control - Mitigation: Multi-pronged         │
+│    retention                                                                 │
+│                                                                              │
+│                                 Success KPIs                                 │
+│                                                                              │
+│  • Market share: +15% by quarter end                                         │
+│  • Churn rate: -25% reduction                                                │
+│  • NPS: +15 points improvement                                               │
+│  • Pipeline value: ₹50Cr by quarter end                                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+DEPARTMENT EXECUTION PLANS
+
+━━━ SALES AGENT ━━━
+  Action Plan:
+    • Implement lead scoring system for pipeline optimization
+    • Launch enterprise sales program targeting large corporates
+    • Introduce cross-sell initiatives for existing customers
+  Budget Request: ₹3,500,000
+  Headcount Request: 10
+  Confidence: 78%
+  Key KPIs: Lead conversion rate: 25%, Pipeline value: ₹50Cr
+
+━━━ MARKETING AGENT ━━━
+  Action Plan:
+    • Launch digital-first brand awareness campaign
+    • Implement content marketing for thought leadership
+    • Run targeted performance marketing for lead generation
+  Budget Request: ₹4,000,000
+  Headcount Request: 6
+  Confidence: 72%
+  Key KPIs: Brand awareness: +20%, Marketing qualified leads: 500
+
+━━━ FINANCE AGENT ━━━
+  Action Plan:
+    • Establish quarterly budget review cadence
+    • Implement ROI tracking for all initiatives
+    • Create scenario models for risk assessment
+  Budget Request: ₹500,000
+  Headcount Request: 1
+  Confidence: 85%
+  Key KPIs: Budget variance: <5%, ROI tracking coverage: 100%
+
+━━━ OPERATIONS AGENT ━━━
+  Action Plan:
+    • Optimize claims processing workflow - reduce TAT by 30%
+    • Implement real-time capacity planning dashboard
+    • Enhance SLA monitoring with automated alerts
+  Budget Request: ₹2,000,000
+  Headcount Request: 5
+  Confidence: 80%
+  Key KPIs: Claims processing time: -30%, SLA compliance: 98%
+
+━━━ SUPPORT AGENT ━━━
+  Action Plan:
+    • Implement proactive churn detection using ML models
+    • Launch voice-of-customer feedback program
+    • Create dedicated 5-person retention team
+  Budget Request: ₹1,200,000
+  Headcount Request: 5
+  Confidence: 75%
+  Key KPIs: NPS: +15 points, First response time: <1 hour
+
+━━━ HR AGENT ━━━
+  Action Plan:
+    • Fast-track hiring for 15 critical roles across departments
+    • Implement skills assessment for internal promotions
+    • Launch internal mobility initiative
+  Budget Request: ₹1,000,000
+  Headcount Request: 15
+  Confidence: 68%
+  Key KPIs: Time to hire: 25 days, Offer acceptance: 85%
+
+
+CONFLICTS DETECTED & RESOLVED
+
+  ⚠️  budget_overrun: Total budget requests (₹12,200,000) exceed available budget
+(₹10,000,000)
+  ⚠️  headcount_overrun: Total headcount requests (42) exceed available (25)
+
+  ✅ All conflicts resolved through negotiation
+
+AUDIT & TRACEABILITY LOG
+
+  [AUD-000001] CEO Orchestrator: Interpret directive...
+        Outcome: Interpreted into 3 goals
+  [AUD-000002] Sales Agent: Proposed: Implement lead scoring system for 
+pipeli...
+        Outcome: PROPOSED
+  [AUD-000003] Marketing Agent: Proposed: Launch digital-first brand awareness 
+cam...
+        Outcome: PROPOSED
+  [AUD-000004] Finance Agent: Proposed: Establish quarterly budget review 
+cadenc...
+        Outcome: PROPOSED
+  [AUD-000005] Operations Agent: Proposed: Optimize claims processing workflow -
+re...
+        Outcome: PROPOSED
+  [AUD-000006] Customer Support Agent: Proposed: Implement proactive churn 
+detection usin...
+        Outcome: PROPOSED
+  [AUD-000007] HR Agent: Proposed: Fast-track hiring for 15 critical roles ...
+        Outcome: PROPOSED - Requires Finance Approval
+  [AUD-000008] CEO Orchestrator: Conflict: budget_overrun...
+        Outcome: Pending
+  [AUD-000009] CEO Orchestrator: Conflict: headcount_overrun...
+        Outcome: Pending
+  [AUD-000010] CEO Orchestrator: Conflict: budget_overrun...
+        Outcome: Proportionally reduced budgets to fit ₹10,000,000 ceiling
+
+  ... and 16 more events
+
+Full output saved to: output_20260204_154625.json
+
+✅ Enterprise plan generated successfully
+

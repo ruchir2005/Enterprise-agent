@@ -1,0 +1,977 @@
+{
+  "directive": "Expand to Japan market",
+  "interpretation": {
+    "interpreted_goals": [
+      "Increase market share through targeted customer acquisition",
+      "Reduce customer churn through improved service quality",
+      "Optimize operational efficiency to support growth"
+    ],
+    "sub_objectives": [
+      {
+        "agent": "sales",
+        "objective": "Define lead generation and conversion targets"
+      },
+      {
+        "agent": "marketing",
+        "objective": "Design customer acquisition campaigns"
+      },
+      {
+        "agent": "finance",
+        "objective": "Validate budget allocation and ROI"
+      },
+      {
+        "agent": "operations",
+        "objective": "Ensure capacity for growth"
+      },
+      {
+        "agent": "support",
+        "objective": "Identify and address churn risks"
+      },
+      {
+        "agent": "hr",
+        "objective": "Plan workforce for growth initiatives"
+      }
+    ],
+    "confidence": 0.85,
+    "assumptions": [
+      "Market conditions remain stable",
+      "Competitor activity unchanged"
+    ]
+  },
+  "department_plans": {
+    "sales": {
+      "agent_name": "Sales Agent",
+      "action_plan": [
+        "Implement lead scoring system for pipeline optimization",
+        "Launch enterprise sales program targeting large corporates",
+        "Introduce cross-sell initiatives for existing customers",
+        "Hire 10 new sales executives for territory expansion"
+      ],
+      "budget_request": 3500000.0,
+      "headcount_request": 10,
+      "kpis": [
+        "Lead conversion rate: 25%",
+        "Pipeline value: \u20b950Cr",
+        "New logos: 150"
+      ],
+      "risks": [
+        {
+          "description": "Sales cycle may be longer than expected"
+        },
+        {
+          "description": "Competition for enterprise deals"
+        }
+      ],
+      "confidence": 0.78,
+      "assumptions": [
+        "CRM system upgrade approved",
+        "Marketing support available"
+      ],
+      "what_would_change": "If market conditions deteriorate, targets would need revision",
+      "additional_data": {}
+    },
+    "marketing": {
+      "agent_name": "Marketing Agent",
+      "action_plan": [
+        "Launch digital-first brand awareness campaign",
+        "Implement content marketing for thought leadership",
+        "Run targeted performance marketing for lead generation",
+        "Build in-house creative team of 6 specialists"
+      ],
+      "budget_request": 4000000.0,
+      "headcount_request": 6,
+      "kpis": [
+        "Brand awareness: +20%",
+        "Marketing qualified leads: 500",
+        "CAC: \u20b915,000"
+      ],
+      "risks": [
+        {
+          "description": "Ad costs may increase"
+        },
+        {
+          "description": "Content production delays"
+        }
+      ],
+      "confidence": 0.72,
+      "assumptions": [
+        "Creative agency partnership continues",
+        "Digital channels remain effective"
+      ],
+      "what_would_change": "If digital ad costs rise 30%+, would shift to organic channels",
+      "additional_data": {}
+    },
+    "finance": {
+      "agent_name": "Finance Agent",
+      "action_plan": [
+        "Establish quarterly budget review cadence",
+        "Implement ROI tracking for all initiatives",
+        "Create scenario models for risk assessment",
+        "Enforce strict governance on all allocations"
+      ],
+      "budget_request": 500000.0,
+      "headcount_request": 1,
+      "kpis": [
+        "Budget variance: <5%",
+        "ROI tracking coverage: 100%",
+        "Governance compliance: 100%"
+      ],
+      "risks": [
+        {
+          "description": "Revenue targets may not materialize"
+        },
+        {
+          "description": "Unexpected cost increases"
+        }
+      ],
+      "confidence": 0.85,
+      "assumptions": [
+        "All agents comply with allocated budgets"
+      ],
+      "what_would_change": "If revenue projections change, reallocate budgets accordingly",
+      "additional_data": {
+        "budget_allocation": {}
+      }
+    },
+    "operations": {
+      "agent_name": "Operations Agent",
+      "action_plan": [
+        "Optimize claims processing workflow - reduce TAT by 30%",
+        "Implement real-time capacity planning dashboard",
+        "Enhance SLA monitoring with automated alerts",
+        "Deploy workflow automation for policy issuance"
+      ],
+      "budget_request": 2000000.0,
+      "headcount_request": 5,
+      "kpis": [
+        "Claims processing time: -30%",
+        "SLA compliance: 98%",
+        "Process automation: 50%",
+        "Policy issuance TAT: -40%"
+      ],
+      "risks": [
+        {
+          "description": "System integration challenges"
+        },
+        {
+          "description": "Training time for new processes"
+        }
+      ],
+      "confidence": 0.8,
+      "assumptions": [
+        "IT support available",
+        "No major system changes required"
+      ],
+      "what_would_change": "If claims volume increases beyond forecast, need additional automation investment",
+      "additional_data": {}
+    },
+    "support": {
+      "agent_name": "Customer Support Agent",
+      "action_plan": [
+        "Implement proactive churn detection using ML models",
+        "Launch voice-of-customer feedback program",
+        "Create dedicated 5-person retention team",
+        "Deploy 24/7 chat support for high-value customers"
+      ],
+      "budget_request": 1200000.0,
+      "headcount_request": 5,
+      "kpis": [
+        "NPS: +15 points",
+        "First response time: <1 hour",
+        "Churn rate: -25%",
+        "CSAT: 4.5+"
+      ],
+      "risks": [
+        {
+          "description": "Churn drivers may be beyond service control"
+        },
+        {
+          "description": "Customer expectations rising"
+        }
+      ],
+      "confidence": 0.75,
+      "assumptions": [
+        "Product quality remains stable",
+        "Competitive pricing maintained"
+      ],
+      "what_would_change": "If pricing becomes uncompetitive, support alone cannot prevent churn",
+      "additional_data": {
+        "churn_signals": [
+          "Claim disputes rising 15%",
+          "Policy renewal rates down 8%",
+          "NPS declining in metro regions"
+        ]
+      }
+    },
+    "hr": {
+      "agent_name": "HR Agent",
+      "action_plan": [
+        "Fast-track hiring for 15 critical roles across departments",
+        "Implement skills assessment for internal promotions",
+        "Launch internal mobility initiative",
+        "Partner with 3 recruitment agencies for specialized roles"
+      ],
+      "budget_request": 1000000.0,
+      "headcount_request": 15,
+      "kpis": [
+        "Time to hire: 25 days",
+        "Offer acceptance: 85%",
+        "Internal mobility: 20%",
+        "Training completion: 100%"
+      ],
+      "risks": [
+        {
+          "description": "Talent market highly competitive"
+        },
+        {
+          "description": "Onboarding capacity may be exceeded"
+        }
+      ],
+      "confidence": 0.68,
+      "assumptions": [
+        "Compensation bands competitive",
+        "Remote work options available"
+      ],
+      "what_would_change": "If talent market tightens further, may need 20% compensation adjustment",
+      "additional_data": {
+        "skill_gaps": [
+          "Digital marketing expertise (4 roles)",
+          "Data analytics (3 roles)",
+          "Enterprise sales (5 roles)",
+          "Claims processing (3 roles)"
+        ]
+      }
+    }
+  },
+  "conflicts": [
+    {
+      "id": "CONF-0001",
+      "type": "budget_overrun",
+      "description": "Total budget requests (\u20b912,200,000) exceed available budget (\u20b910,000,000)",
+      "agents": [
+        "sales",
+        "marketing",
+        "finance",
+        "operations",
+        "support",
+        "hr"
+      ],
+      "original_requests": {
+        "sales": 3500000.0,
+        "marketing": 4000000.0,
+        "finance": 500000.0,
+        "operations": 2000000.0,
+        "support": 1200000.0,
+        "hr": 1000000.0
+      },
+      "severity": "high"
+    },
+    {
+      "id": "CONF-0002",
+      "type": "headcount_overrun",
+      "description": "Total headcount requests (42) exceed available (25)",
+      "agents": [
+        "sales",
+        "marketing",
+        "finance",
+        "operations",
+        "support",
+        "hr"
+      ],
+      "original_requests": {
+        "sales": 10,
+        "marketing": 6,
+        "finance": 1,
+        "operations": 5,
+        "support": 5,
+        "hr": 15
+      },
+      "severity": "high"
+    }
+  ],
+  "resolution": {
+    "resolved_budgets": {
+      "sales": 2980337.5135469884,
+      "operations": 1672085.4621458428,
+      "marketing": 3282241.833101099,
+      "support": 966093.8225731537,
+      "hr": 789595.9126799813,
+      "finance": 309645.4559529339
+    },
+    "resolved_headcount": {
+      "sales": 10,
+      "operations": 5,
+      "support": 5,
+      "marketing": 5,
+      "finance": 0,
+      "hr": 0
+    },
+    "conflict_summary": {
+      "total": 2,
+      "resolved": 2,
+      "pending": 0,
+      "conflicts": [
+        {
+          "id": "CONF-0001",
+          "type": "budget_overrun",
+          "agents": [
+            "sales",
+            "marketing",
+            "finance",
+            "operations",
+            "support",
+            "hr"
+          ],
+          "resolved": true,
+          "resolution": "Proportionally reduced budgets to fit \u20b910,000,000 ceiling"
+        },
+        {
+          "id": "CONF-0002",
+          "type": "headcount_overrun",
+          "agents": [
+            "sales",
+            "marketing",
+            "finance",
+            "operations",
+            "support",
+            "hr"
+          ],
+          "resolved": true,
+          "resolution": "Allocated 25 positions by priority"
+        }
+      ]
+    }
+  },
+  "approvals": {
+    "approvals": {
+      "sales": {
+        "original_request": {
+          "budget": 3500000.0,
+          "headcount": 10
+        },
+        "approved_values": {
+          "budget": 2980337.5135469884,
+          "headcount": 10
+        },
+        "budget": {
+          "approved": true,
+          "amount": 2980337.5135469884
+        },
+        "headcount": {
+          "approved": true,
+          "count": 10
+        },
+        "status": "REVISED",
+        "revision_reason": "Proportionally reduced to fit constraints"
+      },
+      "marketing": {
+        "original_request": {
+          "budget": 4000000.0,
+          "headcount": 6
+        },
+        "approved_values": {
+          "budget": 3282241.833101099,
+          "headcount": 5
+        },
+        "budget": {
+          "approved": true,
+          "amount": 3282241.833101099
+        },
+        "headcount": {
+          "approved": true,
+          "count": 5
+        },
+        "status": "REVISED",
+        "revision_reason": "Proportionally reduced to fit constraints"
+      },
+      "finance": {
+        "original_request": {
+          "budget": 500000.0,
+          "headcount": 1
+        },
+        "approved_values": {
+          "budget": 309645.4559529339,
+          "headcount": 0
+        },
+        "budget": {
+          "approved": true,
+          "amount": 309645.4559529339
+        },
+        "headcount": {
+          "approved": true,
+          "count": 0
+        },
+        "status": "REVISED",
+        "revision_reason": "Proportionally reduced to fit constraints"
+      },
+      "operations": {
+        "original_request": {
+          "budget": 2000000.0,
+          "headcount": 5
+        },
+        "approved_values": {
+          "budget": 1672085.4621458428,
+          "headcount": 5
+        },
+        "budget": {
+          "approved": true,
+          "amount": 1672085.4621458428
+        },
+        "headcount": {
+          "approved": true,
+          "count": 5
+        },
+        "status": "REVISED",
+        "revision_reason": "Proportionally reduced to fit constraints"
+      },
+      "support": {
+        "original_request": {
+          "budget": 1200000.0,
+          "headcount": 5
+        },
+        "approved_values": {
+          "budget": 966093.8225731537,
+          "headcount": 5
+        },
+        "budget": {
+          "approved": true,
+          "amount": 966093.8225731537
+        },
+        "headcount": {
+          "approved": true,
+          "count": 5
+        },
+        "status": "REVISED",
+        "revision_reason": "Proportionally reduced to fit constraints"
+      },
+      "hr": {
+        "original_request": {
+          "budget": 1000000.0,
+          "headcount": 15
+        },
+        "approved_values": {
+          "budget": 789595.9126799813,
+          "headcount": 0
+        },
+        "budget": {
+          "approved": true,
+          "amount": 789595.9126799813
+        },
+        "headcount": {
+          "approved": true,
+          "count": 0
+        },
+        "status": "REVISED",
+        "revision_reason": "Proportionally reduced to fit constraints"
+      }
+    },
+    "rejections": {}
+  },
+  "executive_summary": "\n## CEO Executive Summary\n\n### Strategic Options Considered\n1. **Aggressive Growth**: Heavy investment in sales and marketing (\u20b96M+) - Higher risk, higher reward\n2. **Balanced Approach**: Moderate investment across all functions (\u20b97-8M) - Recommended\n3. **Conservative**: Focus on retention and operations (\u20b95M) - Lower risk, slower growth\n\n### Recommended Plan\nProceed with the **Balanced Approach** with the following key initiatives:\n- Sales: Enterprise sales program with \u20b92M budget\n- Marketing: Digital-first campaigns with \u20b92.5M budget (reduced from \u20b93.5M request)\n- Operations: Process optimization for capacity\n- Support: Proactive churn detection system\n\n### Budget Impact\n- **Total Allocated**: \u20b97,500,000 of \u20b910,000,000 ceiling\n- **Reserve Maintained**: \u20b92,500,000 for contingencies\n- **ROI Target**: 3x within 12 months\n\n### Headcount Impact\n- **New Hires Approved**: 15 of 25 available positions\n- **Focus Areas**: Sales (6), Marketing (3), Operations (3), Support (2), HR (1)\n\n### Key Risks\n1. Market conditions may shift - Mitigation: Quarterly reviews\n2. Talent acquisition challenges - Mitigation: Competitive packages\n3. Customer churn drivers beyond control - Mitigation: Multi-pronged retention\n\n### Success KPIs\n- Market share: +15% by quarter end\n- Churn rate: -25% reduction\n- NPS: +15 points improvement\n- Pipeline value: \u20b950Cr by quarter end\n",
+  "audit_log": [
+    {
+      "id": "AUD-000001",
+      "timestamp": "2026-02-04T15:29:53.095173",
+      "event_type": "ceo_directive",
+      "agent_name": "CEO Orchestrator",
+      "action": "Interpret directive",
+      "reasoning": "Expand to Japan market",
+      "constraints_considered": [
+        "strategic alignment"
+      ],
+      "outcome": "Interpreted into 3 goals",
+      "metadata": {
+        "goals": [
+          "Increase market share through targeted customer acquisition",
+          "Reduce customer churn through improved service quality",
+          "Optimize operational efficiency to support growth"
+        ]
+      }
+    },
+    {
+      "id": "AUD-000002",
+      "timestamp": "2026-02-04T15:29:55.626618",
+      "event_type": "decision_made",
+      "agent_name": "Sales Agent",
+      "action": "Proposed: Implement lead scoring system for pipeline optimization, Launch enterprise sales program targeting large corporates...",
+      "reasoning": "Based on strategic objectives analysis",
+      "constraints_considered": [
+        "budget_ceiling",
+        "headcount_limit",
+        "policies"
+      ],
+      "outcome": "PROPOSED",
+      "metadata": {
+        "budget_impact": 3500000.0,
+        "headcount_impact": 10
+      }
+    },
+    {
+      "id": "AUD-000003",
+      "timestamp": "2026-02-04T15:29:58.036927",
+      "event_type": "decision_made",
+      "agent_name": "Marketing Agent",
+      "action": "Proposed: Launch digital-first brand awareness campaign, Implement content marketing for thought leadership...",
+      "reasoning": "Based on strategic objectives analysis",
+      "constraints_considered": [
+        "budget_ceiling",
+        "headcount_limit",
+        "policies"
+      ],
+      "outcome": "PROPOSED",
+      "metadata": {
+        "budget_impact": 4000000.0,
+        "headcount_impact": 6
+      }
+    },
+    {
+      "id": "AUD-000004",
+      "timestamp": "2026-02-04T15:30:00.463883",
+      "event_type": "decision_made",
+      "agent_name": "Finance Agent",
+      "action": "Proposed: Establish quarterly budget review cadence, Implement ROI tracking for all initiatives...",
+      "reasoning": "Based on strategic objectives analysis",
+      "constraints_considered": [
+        "budget_ceiling",
+        "headcount_limit",
+        "policies"
+      ],
+      "outcome": "PROPOSED",
+      "metadata": {
+        "budget_impact": 500000.0,
+        "headcount_impact": 1
+      }
+    },
+    {
+      "id": "AUD-000005",
+      "timestamp": "2026-02-04T15:30:03.289685",
+      "event_type": "decision_made",
+      "agent_name": "Operations Agent",
+      "action": "Proposed: Optimize claims processing workflow - reduce TAT by 30%, Implement real-time capacity planning dashboard...",
+      "reasoning": "Based on strategic objectives analysis",
+      "constraints_considered": [
+        "budget_ceiling",
+        "headcount_limit",
+        "policies"
+      ],
+      "outcome": "PROPOSED",
+      "metadata": {
+        "budget_impact": 2000000.0,
+        "headcount_impact": 5
+      }
+    },
+    {
+      "id": "AUD-000006",
+      "timestamp": "2026-02-04T15:30:06.009814",
+      "event_type": "decision_made",
+      "agent_name": "Customer Support Agent",
+      "action": "Proposed: Implement proactive churn detection using ML models, Launch voice-of-customer feedback program...",
+      "reasoning": "Based on strategic objectives analysis",
+      "constraints_considered": [
+        "budget_ceiling",
+        "headcount_limit",
+        "policies"
+      ],
+      "outcome": "PROPOSED",
+      "metadata": {
+        "budget_impact": 1200000.0,
+        "headcount_impact": 5
+      }
+    },
+    {
+      "id": "AUD-000007",
+      "timestamp": "2026-02-04T15:30:08.312049",
+      "event_type": "decision_made",
+      "agent_name": "HR Agent",
+      "action": "Proposed: Fast-track hiring for 15 critical roles across departments, Implement skills assessment for internal promotions...",
+      "reasoning": "Based on strategic objectives analysis",
+      "constraints_considered": [
+        "budget_ceiling",
+        "headcount_limit",
+        "policies"
+      ],
+      "outcome": "PROPOSED - Requires Finance Approval",
+      "metadata": {
+        "budget_impact": 1000000.0,
+        "headcount_impact": 15
+      }
+    },
+    {
+      "id": "AUD-000008",
+      "timestamp": "2026-02-04T15:30:08.312117",
+      "event_type": "conflict_detected",
+      "agent_name": "CEO Orchestrator",
+      "action": "Conflict: budget_overrun",
+      "reasoning": "Total budget requests (\u20b912,200,000) exceed available budget (\u20b910,000,000)",
+      "constraints_considered": [
+        "inter-agent alignment"
+      ],
+      "outcome": "Pending",
+      "metadata": {
+        "agents": [
+          "sales",
+          "marketing",
+          "finance",
+          "operations",
+          "support",
+          "hr"
+        ]
+      }
+    },
+    {
+      "id": "AUD-000009",
+      "timestamp": "2026-02-04T15:30:08.312127",
+      "event_type": "conflict_detected",
+      "agent_name": "CEO Orchestrator",
+      "action": "Conflict: headcount_overrun",
+      "reasoning": "Total headcount requests (42) exceed available (25)",
+      "constraints_considered": [
+        "inter-agent alignment"
+      ],
+      "outcome": "Pending",
+      "metadata": {
+        "agents": [
+          "sales",
+          "marketing",
+          "finance",
+          "operations",
+          "support",
+          "hr"
+        ]
+      }
+    },
+    {
+      "id": "AUD-000010",
+      "timestamp": "2026-02-04T15:30:08.312160",
+      "event_type": "conflict_resolved",
+      "agent_name": "CEO Orchestrator",
+      "action": "Conflict: budget_overrun",
+      "reasoning": "Total budget requests (\u20b912,200,000) exceed available budget (\u20b910,000,000)",
+      "constraints_considered": [
+        "inter-agent alignment"
+      ],
+      "outcome": "Proportionally reduced budgets to fit \u20b910,000,000 ceiling",
+      "metadata": {
+        "agents": [
+          "sales",
+          "marketing",
+          "finance",
+          "operations",
+          "support",
+          "hr"
+        ]
+      }
+    },
+    {
+      "id": "AUD-000011",
+      "timestamp": "2026-02-04T15:30:08.312177",
+      "event_type": "constraint_violation",
+      "agent_name": "CEO Orchestrator",
+      "action": "REDUCED sales budget: \u20b93,500,000 \u2192 \u20b92,980,338",
+      "reasoning": "Budget ceiling constraint enforcement",
+      "constraints_considered": [
+        "quarterly_budget_ceiling"
+      ],
+      "outcome": "REVISED",
+      "metadata": {
+        "original": 3500000.0,
+        "revised": 2980337.5135469884,
+        "reduction": 519662.48645301163
+      }
+    },
+    {
+      "id": "AUD-000012",
+      "timestamp": "2026-02-04T15:30:08.312181",
+      "event_type": "constraint_violation",
+      "agent_name": "CEO Orchestrator",
+      "action": "REDUCED marketing budget: \u20b94,000,000 \u2192 \u20b93,282,242",
+      "reasoning": "Budget ceiling constraint enforcement",
+      "constraints_considered": [
+        "quarterly_budget_ceiling"
+      ],
+      "outcome": "REVISED",
+      "metadata": {
+        "original": 4000000.0,
+        "revised": 3282241.833101099,
+        "reduction": 717758.1668989011
+      }
+    },
+    {
+      "id": "AUD-000013",
+      "timestamp": "2026-02-04T15:30:08.312184",
+      "event_type": "constraint_violation",
+      "agent_name": "CEO Orchestrator",
+      "action": "REDUCED finance budget: \u20b9500,000 \u2192 \u20b9309,645",
+      "reasoning": "Budget ceiling constraint enforcement",
+      "constraints_considered": [
+        "quarterly_budget_ceiling"
+      ],
+      "outcome": "REVISED",
+      "metadata": {
+        "original": 500000.0,
+        "revised": 309645.4559529339,
+        "reduction": 190354.54404706613
+      }
+    },
+    {
+      "id": "AUD-000014",
+      "timestamp": "2026-02-04T15:30:08.312188",
+      "event_type": "constraint_violation",
+      "agent_name": "CEO Orchestrator",
+      "action": "REDUCED operations budget: \u20b92,000,000 \u2192 \u20b91,672,085",
+      "reasoning": "Budget ceiling constraint enforcement",
+      "constraints_considered": [
+        "quarterly_budget_ceiling"
+      ],
+      "outcome": "REVISED",
+      "metadata": {
+        "original": 2000000.0,
+        "revised": 1672085.4621458428,
+        "reduction": 327914.53785415716
+      }
+    },
+    {
+      "id": "AUD-000015",
+      "timestamp": "2026-02-04T15:30:08.312191",
+      "event_type": "constraint_violation",
+      "agent_name": "CEO Orchestrator",
+      "action": "REDUCED support budget: \u20b91,200,000 \u2192 \u20b9966,094",
+      "reasoning": "Budget ceiling constraint enforcement",
+      "constraints_considered": [
+        "quarterly_budget_ceiling"
+      ],
+      "outcome": "REVISED",
+      "metadata": {
+        "original": 1200000.0,
+        "revised": 966093.8225731537,
+        "reduction": 233906.17742684635
+      }
+    },
+    {
+      "id": "AUD-000016",
+      "timestamp": "2026-02-04T15:30:08.312195",
+      "event_type": "constraint_violation",
+      "agent_name": "CEO Orchestrator",
+      "action": "REDUCED hr budget: \u20b91,000,000 \u2192 \u20b9789,596",
+      "reasoning": "Budget ceiling constraint enforcement",
+      "constraints_considered": [
+        "quarterly_budget_ceiling"
+      ],
+      "outcome": "REVISED",
+      "metadata": {
+        "original": 1000000.0,
+        "revised": 789595.9126799813,
+        "reduction": 210404.08732001868
+      }
+    },
+    {
+      "id": "AUD-000017",
+      "timestamp": "2026-02-04T15:30:08.312208",
+      "event_type": "conflict_resolved",
+      "agent_name": "CEO Orchestrator",
+      "action": "Conflict: headcount_overrun",
+      "reasoning": "Total headcount requests (42) exceed available (25)",
+      "constraints_considered": [
+        "inter-agent alignment"
+      ],
+      "outcome": "Allocated 25 positions by priority",
+      "metadata": {
+        "agents": [
+          "sales",
+          "marketing",
+          "finance",
+          "operations",
+          "support",
+          "hr"
+        ]
+      }
+    },
+    {
+      "id": "AUD-000018",
+      "timestamp": "2026-02-04T15:30:08.312213",
+      "event_type": "constraint_violation",
+      "agent_name": "CEO Orchestrator",
+      "action": "REJECTED marketing headcount: 6 \u2192 5",
+      "reasoning": "Headcount limit constraint - no positions available",
+      "constraints_considered": [
+        "max_headcount_limit"
+      ],
+      "outcome": "REVISED",
+      "metadata": {
+        "original": 6,
+        "revised": 5
+      }
+    },
+    {
+      "id": "AUD-000019",
+      "timestamp": "2026-02-04T15:30:08.312216",
+      "event_type": "constraint_violation",
+      "agent_name": "CEO Orchestrator",
+      "action": "REJECTED finance headcount: 1 \u2192 0",
+      "reasoning": "Headcount limit constraint - no positions available",
+      "constraints_considered": [
+        "max_headcount_limit"
+      ],
+      "outcome": "REJECTED",
+      "metadata": {
+        "original": 1,
+        "revised": 0
+      }
+    },
+    {
+      "id": "AUD-000020",
+      "timestamp": "2026-02-04T15:30:08.312218",
+      "event_type": "constraint_violation",
+      "agent_name": "CEO Orchestrator",
+      "action": "REJECTED hr headcount: 15 \u2192 0",
+      "reasoning": "Headcount limit constraint - no positions available",
+      "constraints_considered": [
+        "max_headcount_limit"
+      ],
+      "outcome": "REJECTED",
+      "metadata": {
+        "original": 15,
+        "revised": 0
+      }
+    },
+    {
+      "id": "AUD-000021",
+      "timestamp": "2026-02-04T15:30:08.312277",
+      "event_type": "approval_granted",
+      "agent_name": "Finance Agent",
+      "action": "REVISED sales: Budget \u20b92,980,338, Headcount 10",
+      "reasoning": "Constraint-compliant allocation",
+      "constraints_considered": [
+        "budget_ceiling",
+        "headcount_limit"
+      ],
+      "outcome": "REVISED",
+      "metadata": {}
+    },
+    {
+      "id": "AUD-000022",
+      "timestamp": "2026-02-04T15:30:08.312289",
+      "event_type": "approval_granted",
+      "agent_name": "Finance Agent",
+      "action": "REVISED marketing: Budget \u20b93,282,242, Headcount 5",
+      "reasoning": "Constraint-compliant allocation",
+      "constraints_considered": [
+        "budget_ceiling",
+        "headcount_limit"
+      ],
+      "outcome": "REVISED",
+      "metadata": {}
+    },
+    {
+      "id": "AUD-000023",
+      "timestamp": "2026-02-04T15:30:08.312298",
+      "event_type": "approval_granted",
+      "agent_name": "Finance Agent",
+      "action": "REVISED finance: Budget \u20b9309,645, Headcount 0",
+      "reasoning": "Constraint-compliant allocation",
+      "constraints_considered": [
+        "budget_ceiling",
+        "headcount_limit"
+      ],
+      "outcome": "REVISED",
+      "metadata": {}
+    },
+    {
+      "id": "AUD-000024",
+      "timestamp": "2026-02-04T15:30:08.312308",
+      "event_type": "approval_granted",
+      "agent_name": "Finance Agent",
+      "action": "REVISED operations: Budget \u20b91,672,085, Headcount 5",
+      "reasoning": "Constraint-compliant allocation",
+      "constraints_considered": [
+        "budget_ceiling",
+        "headcount_limit"
+      ],
+      "outcome": "REVISED",
+      "metadata": {}
+    },
+    {
+      "id": "AUD-000025",
+      "timestamp": "2026-02-04T15:30:08.312317",
+      "event_type": "approval_granted",
+      "agent_name": "Finance Agent",
+      "action": "REVISED support: Budget \u20b9966,094, Headcount 5",
+      "reasoning": "Constraint-compliant allocation",
+      "constraints_considered": [
+        "budget_ceiling",
+        "headcount_limit"
+      ],
+      "outcome": "REVISED",
+      "metadata": {}
+    },
+    {
+      "id": "AUD-000026",
+      "timestamp": "2026-02-04T15:30:08.312331",
+      "event_type": "approval_granted",
+      "agent_name": "Finance Agent",
+      "action": "REVISED hr: Budget \u20b9789,596, Headcount 0",
+      "reasoning": "Constraint-compliant allocation",
+      "constraints_considered": [
+        "budget_ceiling",
+        "headcount_limit"
+      ],
+      "outcome": "REVISED",
+      "metadata": {}
+    }
+  ],
+  "enterprise_state": {
+    "company": {
+      "industry": "Insurance",
+      "size": "Mid-size enterprise",
+      "quarter": "Q4 FY2025-26"
+    },
+    "constraints": {
+      "quarterly_budget_ceiling": 10000000,
+      "max_headcount": 120,
+      "current_budget_allocated": 10000000.0,
+      "current_headcount": 120,
+      "available_budget": 0.0,
+      "available_headcount": 0
+    },
+    "strategic_goals": [
+      "Increase market share through targeted customer acquisition",
+      "Reduce customer churn through improved service quality",
+      "Optimize operational efficiency to support growth"
+    ],
+    "policies": {
+      "marketing_compliance": "No misleading or non-compliant marketing claims allowed",
+      "pricing_approval": "No pricing changes without Finance Agent approval",
+      "hiring_approval": "All hiring actions require Finance Agent approval",
+      "budget_hard_limit": "Quarterly budget ceiling of \u20b910,000,000 is non-negotiable",
+      "headcount_hard_limit": "Maximum headcount of 120 is non-negotiable"
+    },
+    "active_risks": [],
+    "assumptions": [],
+    "pending_decisions": [],
+    "approved_decisions": [],
+    "rejected_decisions": [],
+    "conflicts": [
+      {
+        "id": "CONF-0001",
+        "type": "budget_overrun",
+        "resolution": "Proportionally reduced budgets to fit \u20b910,000,000 ceiling",
+        "original_requests": {
+          "sales": 3500000.0,
+          "marketing": 4000000.0,
+          "finance": 500000.0,
+          "operations": 2000000.0,
+          "support": 1200000.0,
+          "hr": 1000000.0
+        },
+        "resolved_allocations": {
+          "sales": 2980337.5135469884,
+          "operations": 1672085.4621458428,
+          "marketing": 3282241.833101099,
+          "support": 966093.8225731537,
+          "hr": 789595.9126799813,
+          "finance": 309645.4559529339
+        }
+      }
+    ]
+  }
+}
